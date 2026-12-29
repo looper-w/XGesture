@@ -7455,6 +7455,11 @@ RAM</string>
     <string name="dock_hide_lock_screen_title">إخفاء على شاشة القفل</string>
     <string name="dock_hide_lock_screen_subtitle">إخفاء تلقائي عند قفل الجهاز وإعادة الإظهار بعد فتح القفل</string>
     <string name="side_gestures_tab_direct_dial">القرص</string>
+    <string name="side_gestures_tab_gesture_matrix">مصفوفة الإيماءات</string>
+    <string name="side_gestures_matrix_short">قصير</string>
+    <string name="side_gestures_matrix_long">طويل</string>
+    <string name="side_gestures_matrix_hover">توقف</string>
+    <string name="side_gestures_matrix_return">رجوع</string>
     <string name="side_gestures_tab_hover">تحويم</string>
     <string name="side_gestures_dial_short_badge">قصير</string>
     <string name="side_gestures_dial_long_badge">طويل</string>

@@ -7462,6 +7462,11 @@ o revocar Root permanente para Shell en APatch.</string>
     <string name="dock_hide_lock_screen_title">Ocultar en la pantalla de bloqueo</string>
     <string name="dock_hide_lock_screen_subtitle">Se oculta automáticamente al bloquear el dispositivo y vuelve a mostrarse al desbloquearlo</string>
     <string name="side_gestures_tab_direct_dial">Dial</string>
+    <string name="side_gestures_tab_gesture_matrix">Matriz de gestos</string>
+    <string name="side_gestures_matrix_short">Corto</string>
+    <string name="side_gestures_matrix_long">Largo</string>
+    <string name="side_gestures_matrix_hover">Pausa</string>
+    <string name="side_gestures_matrix_return">Retorno</string>
     <string name="side_gestures_tab_hover">Mantener</string>
     <string name="side_gestures_dial_short_badge">C</string>
     <string name="side_gestures_dial_long_badge">L</string>

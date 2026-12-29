@@ -7482,6 +7482,11 @@ RAM</string>
     <string name="dock_hide_lock_screen_title">Скрывать на экране блокировки</string>
     <string name="dock_hide_lock_screen_subtitle">Автоматически скрывать при блокировке устройства и показывать после разблокировки</string>
     <string name="side_gestures_tab_direct_dial">Диск</string>
+    <string name="side_gestures_tab_gesture_matrix">Матрица жестов</string>
+    <string name="side_gestures_matrix_short">Корот.</string>
+    <string name="side_gestures_matrix_long">Длин.</string>
+    <string name="side_gestures_matrix_hover">Пауза</string>
+    <string name="side_gestures_matrix_return">Возврат</string>
     <string name="side_gestures_tab_hover">Удерж.</string>
     <string name="side_gestures_dial_short_badge">К</string>
     <string name="side_gestures_dial_long_badge">Д</string>

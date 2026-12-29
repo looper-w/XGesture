@@ -539,6 +539,11 @@
     <string name="align_opposite_gestures_use_this_side">使用当前侧（%1$s）</string>
     <string name="align_opposite_gestures_use_opposite_side">使用对侧（%1$s）</string>
     <string name="side_gestures_tab_direct_dial">手势盘</string>
+    <string name="side_gestures_tab_gesture_matrix">手势矩阵</string>
+    <string name="side_gestures_matrix_short">短</string>
+    <string name="side_gestures_matrix_long">长</string>
+    <string name="side_gestures_matrix_hover">停顿</string>
+    <string name="side_gestures_matrix_return">折返</string>
     <string name="side_gestures_tab_hover">悬停</string>
     <string name="side_gestures_dial_short_badge">短</string>
     <string name="side_gestures_dial_long_badge">长</string>

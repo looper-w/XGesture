@@ -7450,6 +7450,11 @@
     <string name="dock_hide_lock_screen_title">ロック画面で非表示</string>
     <string name="dock_hide_lock_screen_subtitle">端末のロック中は自動的に非表示になり、ロック解除後に再表示されます</string>
     <string name="side_gestures_tab_direct_dial">ダイヤル</string>
+    <string name="side_gestures_tab_gesture_matrix">ジェスチャー表</string>
+    <string name="side_gestures_matrix_short">短</string>
+    <string name="side_gestures_matrix_long">長</string>
+    <string name="side_gestures_matrix_hover">停止</string>
+    <string name="side_gestures_matrix_return">折返</string>
     <string name="side_gestures_tab_hover">ホバー</string>
     <string name="side_gestures_dial_short_badge">短</string>
     <string name="side_gestures_dial_long_badge">長</string>

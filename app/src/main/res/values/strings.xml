@@ -2495,6 +2495,11 @@
     <string name="align_opposite_gestures_use_this_side">Use current side (%1$s)</string>
     <string name="align_opposite_gestures_use_opposite_side">Use opposite side (%1$s)</string>
     <string name="side_gestures_tab_direct_dial">Dial</string>
+    <string name="side_gestures_tab_gesture_matrix">Gesture matrix</string>
+    <string name="side_gestures_matrix_short">Short</string>
+    <string name="side_gestures_matrix_long">Long</string>
+    <string name="side_gestures_matrix_hover">Pause</string>
+    <string name="side_gestures_matrix_return">Return</string>
     <string name="side_gestures_tab_hover">Hover</string>
     <string name="side_gestures_dial_short_badge">S</string>
     <string name="side_gestures_dial_long_badge">L</string>
